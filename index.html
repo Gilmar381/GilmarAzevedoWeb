@@ -4,17 +4,17 @@
      <link rel="stylesheet" href="chat-widget.css">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Criação de sites em Mogi das Cruzes | Gilmar Azevedo Web</title>
+<title>Criação de Sites e Chat para Site em Mogi das Cruzes | Gilmar Azevedo Web</title>
 <link rel="icon" href="img/favicon.ico" sizes="any">
 <link rel="icon" type="img/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="icon" type="img/png" sizes="192x192" href="img/favicon-192.png">
 <link rel="apple-touch-icon" href="img/favicon-192.png">
-<meta name="description" content="Criação de sites e landing pages de alta conversão em Mogi das Cruzes e região. Site rápido, que aparece no Google e traz cliente no WhatsApp. Orçamento em 24h.">
+<meta name="description" content="Criação de sites, landing pages e chat para o seu site em Mogi das Cruzes e região. Site rápido, que aparece no Google e leva o cliente direto para o seu WhatsApp. Orçamento em 24h.">
 <link rel="canonical" href="https://gilmarazevedoweb.com.br/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Criação de Sites em Mogi das Cruzes | Gilmar Azevedo Web">
-<meta property="og:description" content="Do briefing à entrega, com site otimizado para Google e conversão no WhatsApp.">
+<meta property="og:title" content="Criação de Sites e Chat para Site em Mogi das Cruzes | Gilmar Azevedo Web">
+<meta property="og:description" content="Sites otimizados para o Google, com chat que coleta o pedido do cliente e envia pronto para o seu WhatsApp.">
 <meta property="og:url" content="https://gilmarazevedoweb.com.br/">
 <meta property="og:image" content="https://gilmarazevedoweb.com.br/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,9 +26,9 @@
   "@type": "ProfessionalService",
   "name": "Gilmar Azevedo Web",
   "url": "https://gilmarazevedoweb.com.br",
-  "description": "Desenvolvimento de sites e landing pages sob medida focadas em vendas.",
+  "description": "Desenvolvimento de sites, landing pages e chat para site sob medida, focados em vendas.",
   "areaServed": ["Mogi das Cruzes", "Suzano", "Poá", "Ferraz de Vasconcelos", "São Paulo", "Brasil"],
-  "serviceType": ["Criação de Sites", "Landing Page", "Site Institucional"]
+  "serviceType": ["Criação de Sites", "Landing Page", "Site Institucional", "Chat para Site", "Chat de Orçamento", "Captação de Leads"]
 }
 </script>
 
@@ -56,6 +56,7 @@
     .brief()
     .design()
     .develop()
+    .addChat()
     .deploy();
 }
 
@@ -64,8 +65,8 @@ const result = buildSite(you);
   <div class="wrap">
     <div class="hero-inner">
       <span class="eyebrow">desenvolvimento web sob medida</span>
-      <h1>Sites e Landing Pages que <em>Vendem</em> de verdade.</h1>
-      <p>Construo sites e landing pages para negócios que precisam de presença online sólida — do briefing ao ar, com acompanhamento em cada etapa.</p>
+      <h1>Sites, Landing Pages e Chat que <em>Vendem</em> de verdade.</h1>
+      <p>Construo sites e landing pages para negócios que precisam de presença online sólida, e posso incluir um chat no site que coleta o pedido do cliente e manda tudo pronto para o seu WhatsApp — do briefing ao ar, com acompanhamento em cada etapa.</p>
       <div class="btn-row">
         <a href="https://wa.me/5511913646541?text=Ol%C3%A1!%20Vi%20seu%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20o%20meu%20projeto." class="btn btn-primary" target="_blank" rel="noopener">Chamar no WhatsApp</a>
         <a href="#portfolio" class="btn btn-ghost">Ver portfólio</a>
@@ -98,21 +99,28 @@ const result = buildSite(you);
       </div>
       <div class="service-card">
         <span class="num">03</span>
+        <h3>Chat para o seu site</h3>
+        <p>Um chat guiado no seu site que responde as dúvidas mais comuns e faz as perguntas certas ao cliente. No final, ele monta o resumo do pedido e envia direto para o seu WhatsApp. Sem mensalidade de plataforma.</p>
+        <a href="#" class="project-link" onclick="var b=document.querySelector('.cw-launcher');if(b)b.click();return false;">Testar o chat desta página →</a>
+        <a href="https://wa.me/5511913646541?text=Ol%C3%A1!%20Vi%20seu%20site%20e%20gostaria%20de%20um%20chat%20no%20site%20do%20meu%20neg%C3%B3cio." class="project-link" target="_blank" rel="noopener">Quero um chat no meu site →</a>
+      </div>
+      <div class="service-card">
+        <span class="num">04</span>
         <h3>Sites para restaurantes</h3>
         <p>Cardápio, ambiente e reservas em um só lugar, com visual que combina com a identidade do seu negócio.</p>
       </div>
       <div class="service-card">
-        <span class="num">04</span>
+        <span class="num">05</span>
         <h3>Páginas de curadoria</h3>
         <p>Estruturas interativas para catálogos, recomendações ou coleções — com filtros e navegação sob medida.</p>
       </div>
       <div class="service-card">
-        <span class="num">05</span>
+        <span class="num">06</span>
         <h3>Manutenção e ajustes</h3>
         <p>Seu site já existe mas precisa de atualização, correção ou uma nova seção? Também cuido disso.</p>
       </div>
       <div class="service-card">
-        <span class="num">06</span>
+        <span class="num">07</span>
         <h3>Consultoria rápida</h3>
         <p>Não sabe por onde começar? Conversamos e te ajudo a decidir o melhor caminho para o seu projeto.</p>
       </div>
@@ -141,9 +149,11 @@ const result = buildSite(you);
       </button>
     </div>
     <div class="step-detail">
-      <p id="stepText">Você me conta o que precisa: pra quem é o site, o que ele precisa fazer e qual o prazo ideal.</p>
+      <p id="stepText">Você me conta o que precisa: pra quem é o site (e o chat, se quiser), o que ele precisa fazer e qual o prazo ideal.</p>
     </div>
   </div>
+</section>
+
 <section id="sobre">
   <div class="wrap">
     <div class="section-head">
@@ -152,7 +162,7 @@ const result = buildSite(you);
     </div>
 
     <div class="sobre-texto">
-      <p>Oi, eu sou o Gilmar, desenvolvedor web em Mogi das Cruzes. Crio sites e landing pages para negócios que querem ser encontrados no Google e receber clientes pelo WhatsApp.</p>
+      <p>Oi, eu sou o Gilmar, desenvolvedor web em Mogi das Cruzes. Crio sites e landing pages para negócios que querem ser encontrados no Google e receber clientes pelo WhatsApp, inclusive com chat no site para organizar o pedido do cliente.</p>
       <p>Sou um desenvolvedor em crescimento e dedico atenção total a cada projeto. Cada cliente recebe o meu melhor, porque o seu resultado é o meu portfólio.</p>
       <p>Você fala direto comigo, do briefing até o site no ar, e os ajustes finais estão incluídos na entrega.</p>
     </div>
@@ -233,6 +243,22 @@ const result = buildSite(you);
         <button class="faq-q">Depois de pronto, dá pra pedir alterações?<span class="icon">+</span></button>
         <div class="faq-a"><p>Sim, a entrega inclui um período combinado pra ajustes finos. Depois disso, também ofereço manutenção sob consulta.</p></div>
       </div>
+      <div class="faq-item">
+        <button class="faq-q">Como funciona o chat no site?<span class="icon">+</span></button>
+        <div class="faq-a"><p>O visitante escolhe opções e responde algumas perguntas (o que precisa, prazo, tipo de negócio). No final, o chat monta um resumo e abre o seu WhatsApp com a mensagem pronta. Você pode testar o chat desta página.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">O chat usa inteligência artificial?<span class="icon">+</span></button>
+        <div class="faq-a"><p>Não. Ele segue um fluxo de perguntas e respostas definido por mim junto com você. Isso deixa o chat previsível, rápido e sem custo mensal de plataforma.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">O chat responde sozinho no WhatsApp?<span class="icon">+</span></button>
+        <div class="faq-a"><p>Não. O chat fica no seu site e organiza o pedido do cliente. A conversa continua com você no WhatsApp, normalmente.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Quanto custa colocar um chat no meu site?<span class="icon">+</span></button>
+        <div class="faq-a"><p>Depende de quantas perguntas e respostas você quer no fluxo. Me chama no WhatsApp contando o seu negócio e te passo um valor sem compromisso.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -278,7 +304,7 @@ const result = buildSite(you);
           </div>
           <div class="field">
             <label for="message">Mensagem</label>
-            <textarea id="message" name="message" rows="4" placeholder="Conte um pouco sobre o seu projeto" required></textarea>
+            <textarea id="message" name="message" rows="4" placeholder="Conte um pouco sobre o seu projeto (site, landing page, chat no site...)" required></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Enviar mensagem</button>
           
@@ -291,7 +317,7 @@ const result = buildSite(you);
 <footer>
   <div class="wrap footer-inner">
     <div class="logo"><span class="tag">&lt;</span><span class="name">GilmarAzevedoWeb</span><span class="tag"> /&gt;</span></div>
-    <p>© 2026 Gilmar Azevedo Web — Desenvolvimento web em Mogi das Cruzes e região.</p>
+    <p>© 2026 Gilmar Azevedo Web — Sites e chat para site em Mogi das Cruzes e região.</p>
   </div>
 </footer>
 
