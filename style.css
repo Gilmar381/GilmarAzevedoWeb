@@ -202,6 +202,40 @@
   .contact-method .label{font-size:11px;color:var(--text-tertiary);font-family:var(--font-mono);display:block;margin-bottom:2px;}
   .contact-method .value{font-size:14px;color:var(--text-primary);font-weight:500;}
 
+ .contact-method.instagram{
+  position: relative;
+  padding-left: 48px;
+}
+
+.contact-method.instagram::before{
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+  background: linear-gradient(
+    45deg,
+    #f09433,
+    #e6683c,
+    #dc2743,
+    #cc2366,
+    #bc1888
+  );
+}
+
+.contact-method.instagram .value a{
+  color: inherit;
+  transition: color .2s ease;
+}
+
+.contact-method.instagram .value a:hover{
+  color: var(--accent);
+}
+
+
   .form-card{background:var(--surface);border:0.5px solid var(--border);border-radius:12px;padding:28px;}
   .form-card h3{font-size:16px;margin-bottom:6px;}
   .form-card .sub{font-size:13px;color:var(--text-tertiary);margin-bottom:20px;}
